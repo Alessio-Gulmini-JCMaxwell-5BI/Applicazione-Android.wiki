@@ -20,3 +20,4 @@ Tutte le attività per la realizzazione dell'applicazione si svolgeranno su Andr
 * degli elementi sono richiesti per poter effettuare il Login o la registrazione, tramite l'uso di uno o più Button.
 * un Database tramite MySQL è richiesto per poter gestire i dati utente.
 * un Database tramite MySQL è richiesto per poter gestire la lista di film.
+* degli elementi sono necessari per il sistema di valutazione dei film. 
