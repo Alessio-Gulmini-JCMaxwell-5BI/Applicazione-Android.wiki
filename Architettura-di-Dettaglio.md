@@ -1,5 +1,5 @@
 L'applicazione sarà composta principalmente da:
-- 4 schermate (realizzate e codificate su Android Studio):
+* 4 schermate (realizzate e codificate su Android Studio):
 * Login
 * Registrazione
 * Area utente
